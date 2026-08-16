@@ -1,4 +1,8 @@
+
+
 # MiniSQL
+
+以下示例程序均使用 `/tmp/minisql` 作为数据库目录，并在启动时删除已有目录。
 
 ## examples/ex0.cpp
 
